@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Development & Embedded Systems Engineering Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --accent-color: #2563eb;
+            --accent-light: #eff6ff;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --bg-light: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 3.5rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+        }
+
+        header p.subtitle {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            max-width: 800px;
+            margin: 0 auto 1.5rem auto;
+        }
+
+        .badge-container {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #38bdf8;
+            padding: 0.38rem 0.85rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+
+        /* Layout em Graste */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            margin-bottom: 0.75rem;
+        }
+
+        .card ul {
+            list-style-type: none;
+        }
+
+        .card ul li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .card ul li::before {
+            content: "■";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-size: 0.6rem;
+            top: 0.4rem;
+        }
+
+        /* Projetos */
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-card h3 {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .project-meta {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 1rem;
+        }
+
+        .project-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .tag-list {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background-color: var(--accent-light);
+            color: var(--accent-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* Contato */
+        .contact-box {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border-radius: 8px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-box p {
+            color: #94a3b8;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1.75rem;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Test Development & Embedded Systems Engineer</h1>
+        <p class="subtitle">Specialized in Automated Test Equipment (ATE), High-Voltage Bus Bar Telemetry, Aerospace/Automotive Hardware Validation & 3D Additive Enclosures.</p>
+        <div class="badge-container">
+            <span class="badge">ATE Architecture</span>
+            <span class="badge">LabVIEW & C/Python</span>
+            <span class="badge">ESP32 Systems</span>
+            <span class="badge">RF & Wireless Protocols</span>
+            <span class="badge">Precision Instrumentation</span>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Visão Geral -->
+        <section>
+            <h2>Executive Overview</h2>
+            <div class="card">
+                <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.7;">
+                    Senior Manufacturing & Test Development Engineer with over two decades of international experience designing, validating, and deploying Automated Test Equipment (ATE) for aerospace and automotive sectors. Proven expertise in developing custom embedded hardware, precision analog/RF measurement circuits, multi-channel harness continuity test benches, and digital manufacturing integrations (SAP/MES).
+                </p>
+            </div>
+        </section>
+
+        <!-- Competências Técnicas -->
+        <section>
+            <h2>Technical Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>Automated Test Systems (ATE)</h3>
+                    <ul>
+                        <li>NI PXIe Chassis & Matrix Relay Configurations</li>
+                        <li>Automated Cable Harness Testing & Isolation</li>
+                        <li>Custom LabVIEW Graphical UI & Sequencing</li>
+                        <li>High-Voltage (Up to 900V) Safety & Isolation</li>
+                        <li>SAP & MES Manufacturing Process Integration</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Embedded Systems & PCB Design</h3>
+                    <ul>
+                        <li>Microcontrollers: ESP32, ESP32-C6, ESP32-S3</li>
+                        <li>Precision ADCs (ADS1115) & Expander ICs (MCP23017)</li>
+                        <li>Optocouplers (TLP187) & Galvanic Isolation</li>
+                        <li>Wireless Telemetry: LoRa, Zigbee, Wi-Fi</li>
+                        <li>C / C++ (ESP-IDF, Arduino) & Python Firmware</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Additive Manufacturing & Enclosures</h3>
+                    <ul>
+                        <li>Custom Industrial Enclosures & Bracket Design</li>
+                        <li>Creality K2 Pro FDM Fabrication</li>
+                        <li>Structural Corner Brackets & Mounting</li>
+                        <li>Rapid Prototyping of Jigs & Test Bench Fixtures</li>
+                        <li>CAD Modeling & Iterative Hardware Shells</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section>
+            <h2>Featured Engineering Projects</h2>
+
+            <div class="project-card">
+                <h3>Portable High-Voltage Bus Bar Telemetry Unit (Up to 900V)</h3>
+                <div class="project-meta">Embedded Hardware • Wireless Telemetry • Aerospace Validation</div>
+                <p>Designed and built a portable MVP for non-intrusive voltage measurement on high-voltage power buses for aerospace e-VTOL platforms. Incorporates wireless data telemetry, high-precision ADC acquisition, and custom FDM structural brackets for line-side validation.</p>
+                <div class="tag-list">
+                    <span class="tag">ESP32-C6</span>
+                    <span class="tag">ADS1115</span>
+                    <span class="tag">High-Voltage Isolation</span>
+                    <span class="tag">Wireless Telemetry</span>
+                    <span class="tag">3D Printing</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Multi-Channel Cable Harness Continuity Test System</h3>
+                <div class="project-meta">Automated Test Equipment (ATE) • Industrial Automation</div>
+                <p>Architected a modular continuity and insulation resistance test system utilizing National Instruments PXIe matrix relays, GPIO expanders, and optocouplers. Fully automated via a custom LabVIEW GUI with database logging for assembly line compliance.</p>
+                <div class="tag-list">
+                    <span class="tag">NI PXIe</span>
+                    <span class="tag">LabVIEW</span>
+                    <span class="tag">MCP23017</span>
+                    <span class="tag">TLP187 Optocouplers</span>
+                    <span class="tag">Cable Harness Validation</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section>
+            <div class="contact-box">
+                <h3>Interested in Technical Collaboration or Engineering Consulting?</h3>
+                <p>Open for discussions regarding automated test systems, embedded hardware development, and industrial manufacturing solutions.</p>
+                <a href="https://linkedin.com" class="contact-btn" target="_blank">Connect on LinkedIn</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bernardes Engineering Portfolio. Hosted on GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
